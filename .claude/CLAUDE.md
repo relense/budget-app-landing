@@ -41,6 +41,11 @@ blocks: the nav's mobile menu toggle, `Waitlist.astro`'s form submit handler (cl
 POST to `WAITLIST_API_URL`), and a shared IntersectionObserver-based scroll-reveal (`[data-reveal]`
 in `src/styles/global.css`, wired up once in `src/layouts/BaseLayout.astro`).
 
+**Hosting:** a Render static site behind Cloudflare (responses carry `rndr-id`; checked
+2026-12-13), not Cloudflare Pages. Render ignores `public/_redirects` (it serves it as a plain
+file) and kept an old `/pricing/` page after that page was deleted, so redirect a removed page
+with Astro's `redirects` option in `astro.config.mjs`, which builds a page over the old path.
+
 ## Commands
 
 ```bash
@@ -190,7 +195,7 @@ the single source of tokens; don't reintroduce a `tailwind.config.js`.
   `.env.example` still documents: `https://staging.api.otterbond.app/waitlist` (not
   `https://budget-app-api-6hrz.onrender.com/waitlist`, which `.env.example`'s comment references
   as the target — that Render URL was the original plan before `budget-app-api` moved to a custom
-  domain). Confirmed via a direct `curl -X POST` (201) and by checking what Cloudflare Pages'
+  domain). Confirmed via a direct `curl -X POST` (201) and by checking what the
   production build actually serves (`WAITLIST_API_URL` is already correctly set there to the
   `staging.api.otterbond.app` URL). No frontend work left here. `.env.example`'s comment is stale
   and should be updated to the real URL next time that file is touched.
