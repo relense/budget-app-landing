@@ -17,12 +17,11 @@ export const ui = {
   en: {
     'meta.title': 'Otterbond: a shared budget and savings tracker',
     'meta.description':
-      'A shared budget for couples and people who live together. Plan the month together, log expenses, and split the categorizing. No ads, no data-selling.',
+      'A shared budget for couples and people who live together. Plan the month together, log expenses, and split the categorizing. Free, no ads, no data-selling.',
 
     'nav.features': 'Features',
     'nav.howItWorks': 'How it works',
     'nav.screens': 'Screens',
-    'nav.pricing': 'Pricing',
     'nav.faq': 'FAQ',
     'nav.tools': 'Tools',
     'nav.getStarted': 'Get started',
@@ -48,7 +47,6 @@ export const ui = {
       "Type the expense. Open the app and it shows what you can spend today, until payday, with the bills still due and your planned savings already covered.",
     'worlds.opens': 'Opens the app',
     'worlds.answer': 'What answers it',
-    'worlds.plusBadge': 'Plus',
     'worlds.seeAll': 'See all eight',
     'worlds.portugal': "Built for Portugal first: set your own payday, and the tax calculators follow our rules.",
     'worlds.exampleNote':
@@ -74,7 +72,6 @@ export const ui = {
         featureTitle: 'One number you both trust',
         featureBody:
           "Two salaries, one rent, one daily Safe to Spend that already counts bills and savings. One of you logs, the other can categorize later, and the app flags what is still uncategorized.",
-        plus: false,
       },
       {
         id: 'spreadsheet',
@@ -85,7 +82,6 @@ export const ui = {
         featureTitle: 'Your sheet, with the maths done',
         featureBody:
           'No bank sync, no formulas to babysit. You type each expense, Otterbond adds it up and tells you what you can spend today. Share it with whoever needs to see it.',
-        plus: false,
       },
       {
         id: 'payday',
@@ -96,8 +92,7 @@ export const ui = {
           'Friday, 7pm. She opens the app, sees there is room today, and books the table. Rent still lands on the 1st.',
         featureTitle: 'The daily number, counted to payday',
         featureBody:
-          "One figure for today, after the bills still due and your planned savings, counted down to your payday. If it says you are short, slow down. On Plus, the timeline marks the lowest point before it happens.",
-        plus: true,
+          "One figure for today, after the bills still due and your planned savings, counted down to your payday. If it says you are short, slow down. The timeline marks the lowest point before it happens.",
       },
       {
         id: 'saver',
@@ -107,8 +102,7 @@ export const ui = {
         moment: "She drags the slider up and watches her date move months closer.",
         featureTitle: 'A fund with a date, and a what-if slider',
         featureBody:
-          "Set a target date and a monthly amount, and Otterbond shows when you will get there. On Plus, slide the amount to see how many months earlier you arrive, and what it costs you per day.",
-        plus: true,
+          "Set a target date and a monthly amount, and Otterbond shows when you will get there. Slide the amount to see how many months earlier you arrive, and what it costs you per day.",
       },
       {
         id: 'freelancer',
@@ -120,7 +114,6 @@ export const ui = {
         featureTitle: "Know what is yours, then plan the rest",
         featureBody:
           "IVA, IRS and Segurança Social take a share of every invoice. The free calculator shows how much. Add it as the monthly amount of a savings fund and your daily number subtracts it until you record the deposit. Log invoices as they are paid and the number adjusts.",
-        plus: false,
       },
       {
         id: 'privacy',
@@ -131,7 +124,6 @@ export const ui = {
         featureTitle: 'You log it, nothing connects',
         featureBody:
           "No bank sync, no account linking, nothing asking you to connect an account. Sign in with a one-time code by email. No ads, no data-selling.",
-        plus: false,
       },
       {
         id: 'expat',
@@ -143,7 +135,6 @@ export const ui = {
         featureTitle: 'Calculators first, then the app',
         featureBody:
           "Free Portugal calculators explain net salary, IRS and the holiday and Christmas subsidies. Then track your budget in euros, or in any of 10 currencies (one per workspace, no conversion).",
-        plus: false,
       },
       {
         id: 'closer',
@@ -154,8 +145,7 @@ export const ui = {
           "When the month is over, she locks it. Six cards later she knows what came in, where it went and what she kept.",
         featureTitle: 'Lock the month, get your wrap',
         featureBody:
-          "Locking freezes a finished month and saves its ending balance. The wrap is free; the full month report and every older month are in Plus.",
-        plus: false,
+          "Locking freezes a finished month and saves its ending balance. Then read the wrap, or open the full report for that month or any month before it.",
       },
     ],
 
@@ -169,6 +159,7 @@ export const ui = {
     'toolsStrip.more': 'and more',
 
     'cta.heading': 'One app, one number, both of you.',
+    'cta.free': 'Free, every feature included, with no limits on workspaces or members. No subscriptions, no ads.',
     'cta.web': 'Open the web app',
     'cta.waitlist': 'Get notified for iOS and Android',
 
@@ -209,7 +200,7 @@ export const ui = {
       },
       {
         title: 'Goals with a date',
-        body: "Every savings fund with a monthly amount tells you when you'll reach it. On Plus, slide the amount to see how much sooner you'd get there.",
+        body: "Every savings fund with a monthly amount tells you when you'll reach it. Slide the amount to see how much sooner you'd get there.",
       },
       {
         title: 'Lock the month, get your wrap',
@@ -221,35 +212,6 @@ export const ui = {
       },
     ],
 
-    'pricing.heading': 'Simple pricing',
-    'pricing.body': 'Everything you need to plan a month together is free. Plus adds the detail behind your number.',
-    'pricing.free.name': 'Free',
-    'pricing.free.price': '€0',
-    'pricing.free.period': '',
-    'pricing.free.features': [
-      'Budget, bills and savings funds',
-      'Safe to Spend daily number',
-      'Month wrap when you lock a month',
-      '2 workspaces (personal + shared), up to 2 people each',
-      'Current and next month',
-      'Choose from 10 currencies',
-      'Friends and quick invites',
-      'Ideas board: vote on what we build next',
-    ],
-    'pricing.plus.name': 'Plus',
-    'pricing.plus.price': '€2.99',
-    'pricing.plus.period': '/month',
-    'pricing.plus.trial': '15-day free trial (card required, once per person)',
-    'pricing.plus.features': [
-      'Everything in Free',
-      'Full timeline, budget pace and smart insights (price changes, duplicate charges and more)',
-      'Full month reports for every month',
-      'Savings what-if slider',
-      '5 workspaces, up to 5 people each',
-      'Plan up to 24 months ahead',
-    ],
-    'pricing.cta': 'Start free trial',
-    'pricing.ctaNote': 'Purchases happen on the web. No app-store markup.',
 
     'freeTools.heading': 'Free tools, no sign-up',
     'freeTools.body':
@@ -314,9 +276,9 @@ export const ui = {
     ],
 
     'faq.heading': 'Frequently asked questions',
-    'faqPage.title': 'Otterbond FAQ: pricing, privacy, bank connection and more',
+    'faqPage.title': 'Otterbond FAQ: cost, privacy, bank connection and more',
     'faqPage.description':
-      'Answers to the questions people ask before they start: what Safe to Spend is, why there is no bank connection, what is free and what is in Plus, and what happens to your data.',
+      'Answers to the questions people ask before they start: what Safe to Spend is, why there is no bank connection, what it costs, and what happens to your data.',
     'faqPage.body':
       'What it costs, what it connects to and what happens to your data: the questions people ask before they start.',
     'faq.more': 'See every answer',
@@ -343,18 +305,12 @@ export const ui = {
       {
         question: 'Is Otterbond free?',
         answer:
-          'Yes, the core of Otterbond, budgeting, bills, savings funds, and your daily Safe to Spend number, is free. Plus is an optional paid tier for people who want the detail behind that number.',
-      },
-      {
-        question: "What's in Plus?",
-        answer:
-          "The timeline, pace and insights behind your Safe to Spend number, full month reports for every month, the savings what-if slider, five workspaces instead of two (with up to five people each), and planning up to 24 months ahead. The 15-day trial needs a card and is granted once per person.",
-        link: { label: 'See pricing', hash: '#pricing' },
+          "Yes, completely. Otterbond is free for anyone to use: no paid plans, no subscriptions, no trials and no ads. Every feature is included, with no limits on how many workspaces you have or how many people share one.",
       },
       {
         question: 'Can I share a budget with someone else?',
         answer:
-          "Yes. Keep a personal budget private, or share a workspace with your partner as an Editor (can add and edit everything) or a Viewer (read-only). Invite anyone who already has an Otterbond account by email, or send an app invite if they don't yet; adding friends is optional. Uncategorized expenses, friend requests and workspace invites show up in the app's notifications. Free includes 2 workspaces with up to 2 people each; Plus includes 5 workspaces with up to 5 people each.",
+          "Yes. Keep a personal budget private, or share a workspace with your partner as an Editor (can add and edit everything) or a Viewer (read-only). Invite anyone who already has an Otterbond account by email, or send an app invite if they don't yet; adding friends is optional. Uncategorized expenses, friend requests and workspace invites show up in the app's notifications. There is no limit on how many workspaces you have or how many people share one.",
       },
       {
         question: 'What currencies does it support?',
@@ -420,7 +376,6 @@ export const ui = {
     'footer.tagline': 'A shared, multi-currency budget and savings tracker.',
     'footer.productHeading': 'Otterbond',
     'footer.whoFor': "Who it's for",
-    'footer.pricing': 'Pricing',
     'footer.faq': 'FAQ',
     'footer.legalHeading': 'Legal',
     'footer.privacy': 'Privacy Policy',
@@ -449,12 +404,11 @@ export const ui = {
   'pt-pt': {
     'meta.title': 'Otterbond: um orçamento e poupanças partilhados',
     'meta.description':
-      'Um orçamento partilhado para casais e pessoas que vivem juntas. Planeiem o mês, registem despesas, e dividam o trabalho. Sem anúncios, sem venda de dados.',
+      'Um orçamento partilhado para casais e pessoas que vivem juntas. Planeiem o mês, registem despesas, e dividam o trabalho. Gratuita, sem anúncios, sem venda de dados.',
 
     'nav.features': 'Funcionalidades',
     'nav.howItWorks': 'Como funciona',
     'nav.screens': 'Ecrãs',
-    'nav.pricing': 'Preços',
     'nav.faq': 'FAQ',
     'nav.tools': 'Ferramentas',
     'nav.getStarted': 'Começar',
@@ -480,7 +434,6 @@ export const ui = {
       "Escreve a despesa. Abre a app e vê o que podes gastar hoje, até ao ordenado, com as contas que faltam pagar e as poupanças planeadas já cobertas.",
     'worlds.opens': 'Abre a app',
     'worlds.answer': 'O que responde',
-    'worlds.plusBadge': 'Plus',
     'worlds.seeAll': 'Ver os oito',
     'worlds.portugal': "Feita primeiro para Portugal: defines o teu dia de ordenado, e as calculadoras seguem as nossas regras fiscais.",
     'worlds.exampleNote':
@@ -506,7 +459,6 @@ export const ui = {
         featureTitle: 'Um número em que os dois confiam',
         featureBody:
           "Dois ordenados, uma renda, um Disponível para Gastar diário que já conta com as contas e as poupanças. Um regista, o outro pode categorizar mais tarde, e a app assinala o que ainda está por categorizar.",
-        plus: false,
       },
       {
         id: 'spreadsheet',
@@ -517,7 +469,6 @@ export const ui = {
         featureTitle: 'A tua folha, com as contas feitas',
         featureBody:
           'Sem sincronização bancária, sem fórmulas para vigiar. Escreves cada despesa, a Otterbond soma tudo e diz-te o que podes gastar hoje. Partilha com quem precisar de ver.',
-        plus: false,
       },
       {
         id: 'payday',
@@ -528,8 +479,7 @@ export const ui = {
           'Sexta-feira, 19h. Abre a app, vê que hoje há margem e reserva a mesa. A renda continua a sair no dia 1.',
         featureTitle: 'O número diário, contado até ao ordenado',
         featureBody:
-          "Um valor para hoje, depois das contas que faltam pagar e das poupanças planeadas, contado até ao dia do ordenado. Se diz que estás curto, abranda. No Plus, a linha do tempo marca o ponto mais baixo antes de acontecer.",
-        plus: true,
+          "Um valor para hoje, depois das contas que faltam pagar e das poupanças planeadas, contado até ao dia do ordenado. Se diz que estás curto, abranda. A linha do tempo marca o ponto mais baixo antes de acontecer.",
       },
       {
         id: 'saver',
@@ -539,8 +489,7 @@ export const ui = {
         moment: "Arrasta o cursor para cima e vê a data aproximar-se meses.",
         featureTitle: 'Um fundo com data, e um cursor de simulação',
         featureBody:
-          "Define uma data e um valor mensal, e a Otterbond mostra quando lá chegas. No Plus, desliza o valor para ver quantos meses antes chegas, e quanto te custa por dia.",
-        plus: true,
+          "Define uma data e um valor mensal, e a Otterbond mostra quando lá chegas. Desliza o valor para ver quantos meses antes chegas, e quanto te custa por dia.",
       },
       {
         id: 'freelancer',
@@ -552,7 +501,6 @@ export const ui = {
         featureTitle: "Sabe o que é teu e planeia o resto",
         featureBody:
           "O IVA, o IRS e a Segurança Social ficam com uma parte de cada recibo. O simulador gratuito mostra quanto. Acrescenta-o como valor mensal de um fundo de poupança e o teu número diário desconta-o até registares o depósito. Regista os recibos à medida que são pagos e o número ajusta-se.",
-        plus: false,
       },
       {
         id: 'privacy',
@@ -563,7 +511,6 @@ export const ui = {
         featureTitle: 'Tu registas, nada se liga',
         featureBody:
           "Sem sincronização bancária, sem ligar contas, nada a pedir-te para ligares uma conta. Entras com um código único por email. Sem anúncios, sem venda de dados.",
-        plus: false,
       },
       {
         id: 'expat',
@@ -575,7 +522,6 @@ export const ui = {
         featureTitle: 'Primeiro as calculadoras, depois a app',
         featureBody:
           "As calculadoras gratuitas explicam o salário líquido, o IRS e os subsídios de férias e Natal. Depois acompanha o teu orçamento em euros, ou em qualquer das 10 moedas (uma por espaço, sem conversão).",
-        plus: false,
       },
       {
         id: 'closer',
@@ -586,8 +532,7 @@ export const ui = {
           "Quando o mês acaba, fecha-o. Seis cartões depois, sabe o que entrou, para onde foi e o que ficou.",
         featureTitle: 'Fecha o mês, recebe o teu resumo',
         featureBody:
-          "Fechar o mês congela um mês terminado e guarda o seu saldo final. O resumo é grátis; o relatório completo e todos os meses anteriores estão no Plus.",
-        plus: false,
+          "Fechar o mês congela um mês terminado e guarda o seu saldo final. Depois lê o resumo, ou abre o relatório completo desse mês ou de qualquer mês anterior.",
       },
     ],
 
@@ -601,6 +546,7 @@ export const ui = {
     'toolsStrip.more': 'e mais',
 
     'cta.heading': 'Uma app, um número, os dois.',
+    'cta.free': 'Gratuita, com todas as funcionalidades incluídas e sem limites de espaços ou de membros. Sem subscrições, sem anúncios.',
     'cta.web': 'Abrir a aplicação web',
     'cta.waitlist': 'Avisa-me do iOS e do Android',
 
@@ -641,7 +587,7 @@ export const ui = {
       },
       {
         title: 'Objetivos com data',
-        body: 'Cada fundo de poupança com um valor mensal diz-te quando o vais alcançar. No Plus, desliza o valor para ver quanto mais cedo lá chegas.',
+        body: 'Cada fundo de poupança com um valor mensal diz-te quando o vais alcançar. Desliza o valor para ver quanto mais cedo lá chegas.',
       },
       {
         title: 'Fecha o mês, recebe o teu resumo',
@@ -653,36 +599,6 @@ export const ui = {
       },
     ],
 
-    'pricing.heading': 'Preços simples',
-    'pricing.body':
-      'Tudo o que precisas para planear o mês em conjunto é grátis. O Plus acrescenta o detalhe por trás do teu número.',
-    'pricing.free.name': 'Grátis',
-    'pricing.free.price': '€0',
-    'pricing.free.period': '',
-    'pricing.free.features': [
-      'Orçamento, contas e fundos de poupança',
-      'Número diário Disponível para Gastar',
-      'Resumo do mês ao fechares um mês',
-      '2 espaços (pessoal + partilhado), até 2 pessoas em cada',
-      'Mês atual e o seguinte',
-      'Escolhe entre 10 moedas',
-      'Amigos e convites rápidos',
-      'Quadro de ideias: vota no que construímos a seguir',
-    ],
-    'pricing.plus.name': 'Plus',
-    'pricing.plus.price': '€2.99',
-    'pricing.plus.period': '/mês',
-    'pricing.plus.trial': '15 dias grátis (exige cartão, uma vez por pessoa)',
-    'pricing.plus.features': [
-      'Tudo o que há no Grátis',
-      'Linha do tempo completa, ritmo e informações inteligentes (mudanças de preço, cobranças duplicadas e mais)',
-      'Relatórios de mês completos, de todos os meses',
-      'Cursor de simulação para poupanças',
-      '5 espaços, até 5 pessoas em cada',
-      'Planeia até 24 meses à frente',
-    ],
-    'pricing.cta': 'Começar avaliação grátis',
-    'pricing.ctaNote': 'As compras acontecem na web. Sem sobretaxa de loja de aplicações.',
 
     'freeTools.heading': 'Ferramentas gratuitas, sem registo',
     'freeTools.body':
@@ -747,9 +663,9 @@ export const ui = {
     ],
 
     'faq.heading': 'Perguntas frequentes',
-    'faqPage.title': 'Perguntas frequentes sobre a Otterbond: preços, privacidade, ligação ao banco e mais',
+    'faqPage.title': 'Perguntas frequentes sobre a Otterbond: custo, privacidade, ligação ao banco e mais',
     'faqPage.description':
-      'Respostas às perguntas que as pessoas fazem antes de começar: o que é o Disponível para Gastar, porque não há ligação ao banco, o que é grátis e o que tem o Plus, e o que acontece aos teus dados.',
+      'Respostas às perguntas que as pessoas fazem antes de começar: o que é o Disponível para Gastar, porque não há ligação ao banco, quanto custa, e o que acontece aos teus dados.',
     'faqPage.body':
       'Quanto custa, a que se liga e o que acontece aos teus dados: as perguntas que as pessoas fazem antes de começar.',
     'faq.more': 'Ver todas as respostas',
@@ -776,18 +692,12 @@ export const ui = {
       {
         question: 'A Otterbond é gratuita?',
         answer:
-          'Sim, o essencial da Otterbond, orçamento, contas e fundos de poupança, e o teu número diário Disponível para Gastar, é gratuito. O Plus é um plano pago opcional para quem quer o detalhe por trás desse número.',
-      },
-      {
-        question: 'O que tem o Plus?',
-        answer:
-          "A linha do tempo, o ritmo e as informações por trás do teu número Disponível para Gastar, relatórios de mês completos de todos os meses, o cursor de simulação das poupanças, cinco espaços em vez de dois (com até cinco pessoas em cada), e planeamento até 24 meses à frente. A avaliação de 15 dias exige cartão e é dada uma vez por pessoa.",
-        link: { label: 'Ver preços', hash: '#pricing' },
+          'Sim, totalmente. A Otterbond é gratuita para quem a quiser usar: sem planos pagos, sem subscrições, sem períodos experimentais e sem anúncios. Todas as funcionalidades estão incluídas, sem limites no número de espaços nem de pessoas que partilham cada um.',
       },
       {
         question: 'Posso partilhar um orçamento com outra pessoa?',
         answer:
-          "Sim. Mantém um orçamento pessoal privado, ou partilha um espaço com o teu parceiro, como Editor (pode adicionar e editar tudo) ou como Visualizador (só leitura). Convida por email quem já tem conta na Otterbond, ou envia um convite para a app a quem ainda não tem; adicionar amigos é opcional. As despesas por categorizar, os pedidos de amizade e os convites para espaços aparecem nas notificações da app. O plano Grátis inclui 2 espaços com até 2 pessoas em cada; o Plus inclui 5 espaços com até 5 pessoas em cada.",
+          "Sim. Mantém um orçamento pessoal privado, ou partilha um espaço com o teu parceiro, como Editor (pode adicionar e editar tudo) ou como Visualizador (só leitura). Convida por email quem já tem conta na Otterbond, ou envia um convite para a app a quem ainda não tem; adicionar amigos é opcional. As despesas por categorizar, os pedidos de amizade e os convites para espaços aparecem nas notificações da app. Não há limite de espaços nem de pessoas a partilhar cada um.",
       },
       {
         question: 'Que moedas são suportadas?',
@@ -853,7 +763,6 @@ export const ui = {
     'footer.tagline': 'Um controlo de orçamento e poupanças partilhado e multi-moeda.',
     'footer.productHeading': 'Otterbond',
     'footer.whoFor': 'Para quem',
-    'footer.pricing': 'Preços',
     'footer.faq': 'FAQ',
     'footer.legalHeading': 'Legal',
     'footer.privacy': 'Política de Privacidade',

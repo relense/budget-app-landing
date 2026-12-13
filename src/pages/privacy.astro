@@ -6,7 +6,7 @@ const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
 const CONTACT_EMAIL = 'info@otterbond.app';
-const LAST_UPDATED = 'September 17, 2026';
+const LAST_UPDATED = 'December 13, 2026';
 ---
 
 <LegalLayout
@@ -26,7 +26,7 @@ const LAST_UPDATED = 'September 17, 2026';
   <h2>What we collect</h2>
   <p>
     <strong>Account data:</strong> the email address you sign in with, an optional display name,
-    your currency preference, and your billing plan (Free or Plus).
+    and your currency preference.
   </p>
   <p>
     <strong>Financial data you enter:</strong> budgets, categories, transactions, recurring
@@ -43,10 +43,8 @@ const LAST_UPDATED = 'September 17, 2026';
     your account; votes are never shown to anyone else, only as an aggregate count.
   </p>
   <p>
-    <strong>Payment data, if you subscribe to Plus:</strong> Stripe, our payment processor,
-    collects and stores your payment details directly — we never see or store your card number.
-    We keep only that you have a subscription, which plan, and a Stripe customer reference, so we
-    can manage it on your behalf.
+    <strong>No payment data:</strong> the Service is free, so we never ask for or store card or
+    other payment details.
   </p>
   <p>
     <strong>Product usage data:</strong> a curated set of in-app actions (for example signing in,
@@ -67,9 +65,12 @@ const LAST_UPDATED = 'September 17, 2026';
     we hold.
   </p>
   <p>
-    We do not use third-party analytics, advertising, or tracking of any kind — the only analytics
-    we run is the first-party product usage data described above — and we do not use cookies other
-    than the single authentication cookie described below.
+    The app itself uses no third-party analytics, advertising, or tracking of any kind — the only
+    analytics it runs is the first-party product usage data described above. This website
+    (otterbond.app) is different in one way: if you accept the cookie banner, it loads Google
+    Analytics to count visits and see which pages are read. If you reject it, or never answer,
+    Google Analytics is never loaded. Your choice is remembered in your browser's local storage;
+    clearing this site's storage brings the banner back so you can choose again.
   </p>
   <p>
     <strong>Waitlist email:</strong> if you join the waitlist on this site, we store the email
@@ -92,14 +93,14 @@ const LAST_UPDATED = 'September 17, 2026';
 
   <h2>Who we share it with</h2>
   <p>
-    We use a small number of infrastructure and payment providers to run the Service, each acting
+    We use a small number of infrastructure providers to run the Service, each acting
     as a data processor on our behalf, under their own security and privacy commitments:
   </p>
   <p>
-    <strong>SendGrid</strong> - delivers the one-time login codes we email you.<br />
+    <strong>Brevo</strong> - delivers the emails we send you, such as one-time login codes and workspace invites.<br />
     <strong>Render</strong> - hosts our application servers and database.<br />
-    <strong>Stripe</strong> - processes payments if you subscribe to Plus, and handles your payment
-    details directly; we never see your card number.<br />
+    <strong>Google Analytics</strong> - website visit statistics for otterbond.app, only if you
+    accept the cookie banner. Never used in the app.<br />
     <strong>Sentry</strong> - receives automatic reports of unexpected server errors, so we can
     find and fix bugs. Routine failures like invalid input or rate limiting are never reported,
     only genuine, unexpected bugs.
@@ -117,8 +118,7 @@ const LAST_UPDATED = 'September 17, 2026';
   </p>
   <p>
     If you delete your account, everything that's exclusively yours — your account, your personal
-    workspace data, and your product usage history — is permanently removed immediately, and any
-    active Plus subscription is cancelled immediately as part of the same operation. Two narrow,
+    workspace data, and your product usage history — is permanently removed immediately. Two narrow,
     deliberate exceptions: data you contributed to a workspace shared with others stays in that
     workspace for the remaining members, with your name removed from it; and anything you posted
     to the public Ideas Board (a post or comment) stays visible, with your name replaced. See
@@ -151,8 +151,9 @@ const LAST_UPDATED = 'September 17, 2026';
 
   <h2>Cookies & local storage</h2>
   <p>
-    We set exactly one cookie: an httpOnly authentication cookie that keeps you signed in. It
-    cannot be read by page scripts and is not used for tracking. Separately, a few UI preferences
+    The app sets exactly one cookie: an httpOnly authentication cookie that keeps you signed in. It
+    cannot be read by page scripts and is not used for tracking. This website sets no cookies of
+    its own; Google Analytics sets its cookies only if you accept the cookie banner. Separately, a few UI preferences
     are stored in your browser's local storage, as described above. These never leave your device.
   </p>
 
@@ -165,7 +166,7 @@ const LAST_UPDATED = 'September 17, 2026';
 
   <h2>International data transfers</h2>
   <p>
-    Our infrastructure and payment providers may process data in countries other than your own. Where this
+    Our infrastructure providers may process data in countries other than your own. Where this
     happens, we rely on those providers' own safeguards for transferring data internationally in
     compliance with applicable law.
   </p>
