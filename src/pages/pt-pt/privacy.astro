@@ -10,7 +10,7 @@ const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
 const CONTACT_EMAIL = 'info@otterbond.app';
-const LAST_UPDATED = 'September 17, 2026';
+const LAST_UPDATED = 'December 13, 2026';
 ---
 
 <LegalLayout
@@ -30,7 +30,7 @@ const LAST_UPDATED = 'September 17, 2026';
   <h2>O que recolhemos</h2>
   <p>
     <strong>Dados da conta:</strong> o endereço de email com que inicias sessão, um nome de
-    apresentação opcional, a tua moeda preferida, e o teu plano de subscrição (Grátis ou Plus).
+    apresentação opcional, e a tua moeda preferida.
   </p>
   <p>
     <strong>Dados financeiros que introduzes:</strong> orçamentos, categorias, transações,
@@ -48,10 +48,8 @@ const LAST_UPDATED = 'September 17, 2026';
     mostrados a mais ninguém, apenas como uma contagem agregada.
   </p>
   <p>
-    <strong>Dados de pagamento, se subscreveres o Plus:</strong> a Stripe, o nosso processador de
-    pagamentos, recolhe e guarda os teus dados de pagamento diretamente — nunca vemos nem
-    armazenamos o número do teu cartão. Guardamos apenas que tens uma subscrição, qual o plano, e
-    uma referência de cliente Stripe, para a podermos gerir em teu nome.
+    <strong>Sem dados de pagamento:</strong> o Serviço é gratuito, por isso nunca pedimos nem
+    guardamos dados de cartão ou outros dados de pagamento.
   </p>
   <p>
     <strong>Dados de utilização do produto:</strong> um conjunto selecionado de ações dentro da
@@ -74,9 +72,13 @@ const LAST_UPDATED = 'September 17, 2026';
     transmitidos e não fazem parte de quaisquer dados de conta que detemos.
   </p>
   <p>
-    Não utilizamos análise de tráfego, publicidade, nem rastreio de terceiros de qualquer tipo — a
-    única análise que fazemos são os dados de utilização do produto descritos acima, exclusivamente
-    nossos — e não utilizamos cookies além da única cookie de autenticação descrita abaixo.
+    A aplicação não utiliza análise de tráfego, publicidade, nem rastreio de terceiros de qualquer
+    tipo — a única análise que faz são os dados de utilização do produto descritos acima,
+    exclusivamente nossos. Este site (otterbond.app) difere num ponto: se aceitares o aviso de
+    cookies, carrega o Google Analytics para contar visitas e ver que páginas são lidas. Se
+    recusares, ou nunca responderes, o Google Analytics nunca é carregado. A tua escolha fica
+    guardada no armazenamento local do navegador; se limpares os dados deste site, o aviso volta a
+    aparecer para escolheres de novo.
   </p>
   <p>
     <strong>Email da lista de espera:</strong> se te inscreveres na lista de espera neste site,
@@ -99,15 +101,16 @@ const LAST_UPDATED = 'September 17, 2026';
 
   <h2>Com quem partilhamos os dados</h2>
   <p>
-    Utilizamos um pequeno número de fornecedores de infraestrutura e de pagamentos para operar o
+    Utilizamos um pequeno número de fornecedores de infraestrutura para operar o
     Serviço, cada um a atuar como subcontratante em nosso nome, sob os seus próprios compromissos
     de segurança e privacidade:
   </p>
   <p>
-    <strong>SendGrid</strong> - entrega os códigos de início de sessão únicos que te enviamos por email.<br />
-    <strong>Render</strong> - aloja os nossos servidores de aplicação e a base de dados.<br />
-    <strong>Stripe</strong> - processa pagamentos se subscreveres o Plus, e trata dos teus dados de
-    pagamento diretamente; nunca vemos o número do teu cartão.<br />
+    <strong>Brevo</strong> - entrega os emails que te enviamos, como os códigos de início de sessão únicos e os convites para espaços.<br />
+    <strong>Render</strong> - aloja os nossos servidores de aplicação.<br />
+    <strong>Neon</strong> - aloja a nossa base de dados.<br />
+    <strong>Google Analytics</strong> - estatísticas de visitas ao site otterbond.app, apenas se
+    aceitares o aviso de cookies. Nunca é usado na aplicação.<br />
     <strong>Sentry</strong> - recebe relatórios automáticos de erros inesperados no servidor, para
     podermos encontrar e corrigir problemas. Falhas de rotina, como dados inválidos ou limites de
     utilização (rate limiting), nunca são reportadas — apenas erros genuínos e inesperados.
@@ -127,8 +130,7 @@ const LAST_UPDATED = 'September 17, 2026';
   <p>
     Se eliminares a tua conta, tudo o que é exclusivamente teu — a tua conta, os dados do teu
     espaço de trabalho pessoal, e o teu histórico de utilização do produto — é removido
-    permanentemente de imediato, e qualquer subscrição Plus ativa é cancelada de imediato como
-    parte da mesma operação. Há duas exceções restritas e deliberadas: os dados que contribuíste
+    permanentemente de imediato. Há duas exceções restritas e deliberadas: os dados que contribuíste
     para um espaço de trabalho partilhado com outras pessoas permanecem nesse espaço de trabalho
     para os restantes membros, com o teu nome removido; e o que publicaste no Ideas Board público
     (uma publicação ou comentário) permanece visível, com o teu nome substituído. Consulta "Os teus
@@ -164,8 +166,10 @@ const LAST_UPDATED = 'September 17, 2026';
 
   <h2>Cookies e armazenamento local</h2>
   <p>
-    Utilizamos apenas uma cookie: uma cookie de autenticação httpOnly que mantém a tua sessão
-    iniciada. Não pode ser lida por scripts da página e não é utilizada para rastreio.
+    A aplicação utiliza apenas uma cookie: uma cookie de autenticação httpOnly que mantém a tua
+    sessão iniciada. Não pode ser lida por scripts da página e não é utilizada para rastreio. Este
+    site não define cookies próprias; o Google Analytics só define as suas se aceitares o aviso de
+    cookies.
     Separadamente, algumas preferências de interface são guardadas no armazenamento local do teu
     navegador, como descrito acima. Estas nunca saem do teu dispositivo.
   </p>
@@ -180,7 +184,7 @@ const LAST_UPDATED = 'September 17, 2026';
 
   <h2>Transferências internacionais de dados</h2>
   <p>
-    Os nossos fornecedores de infraestrutura e de pagamentos poderão tratar dados em países diferentes do teu.
+    Os nossos fornecedores de infraestrutura poderão tratar dados em países diferentes do teu.
     Nesses casos, confiamos nas salvaguardas próprias desses fornecedores para transferências
     internacionais de dados, em conformidade com a legislação aplicável.
   </p>

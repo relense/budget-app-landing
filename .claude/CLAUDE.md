@@ -53,7 +53,7 @@ npm run preview   # serve the production build locally
 ## Structure
 
 - `src/components/` — one section per file, assembled in `src/pages/index.astro`. The homepage order
-  is `Hero` → `PersonaWorlds` (first 5 personas, `id="features"`) → `HowItWorks` → `Pricing` →
+  is `Hero` → `PersonaWorlds` (first 5 personas, `id="features"`) → `HowItWorks` →
   `FreeToolsStrip` → `Faq` → `ClosingCta` (`id="get-the-app"`) → `Waitlist`. `TrustStrip`,
   `GetTheApp`, `Problem`, `FeatureGrid`, `ScreenshotGallery`, `FreeTools` and `Community` are no
   longer rendered on the homepage but the files are kept.
